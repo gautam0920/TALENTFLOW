@@ -1,0 +1,119 @@
+.sidebar-glass nav a {
+  transition: background 0.18s, color 0.18s;
+}
+.sidebar-glass nav a:hover {
+  background: linear-gradient(90deg, #ff5722 0%, #22c55e 100%) !important;
+  color: #fff !important;
+  box-shadow: 0 2px 16px #ff572244;
+}
+
+ .sidebar-glass {
+  background: rgba(24,24,27,0.2);
+  box-shadow: 8px 0 32px #0008;
+  backdrop-filter: blur(16px);
+  border-right: 2.5px solid #22c55e33;
+  transition: left 0.45s cubic-bezier(.4,2,.6,1), box-shadow 0.3s cubic-bezier(.4,2,.6,1);
+  z-index: 150 !important;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 220px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+}
+
+.sidebar-glass.closed {
+  left: -260px !important;
+  box-shadow: none !important;
+}
+
+.sidebar-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(30,41,59,0.35);
+  z-index: 140 !important;
+  transition: background 0.35s cubic-bezier(.4,2,.6,1), width 0.35s cubic-bezier(.4,2,.6,1);
+}
+
+.sidebar-hamburger {
+  position: fixed;
+  top: 18px;
+  left: 18px;
+  z-index: 200 !important;
+  width: 48px;
+  height: 48px;
+  border: none;
+  background: rgba(24,24,27,0.85);
+  border-radius: 16px;
+  box-shadow: 0 4px 24px #0008;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #22c55e;
+  font-size: 32px;
+  transition: background 0.25s;
+  backdrop-filter: blur(6px);
+}
+
+.sidebar-close-btn {
+  position: absolute;
+  top: 18px;
+  right: 12px;
+  background: none;
+  border: none;
+  color: #cbd5e1;
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 160;
+  padding: 0 !important;
+  transition: color 0.2s;
+}
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
